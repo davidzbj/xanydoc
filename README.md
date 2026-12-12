@@ -320,3 +320,4 @@ Releases are tagged `v<version>`, which publishes the crate, the npm package, an
 ## License
 
 [MIT](LICENSE)
+# xanydoc
